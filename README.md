@@ -1,59 +1,31 @@
-# ReachCrmFrontend
+# 🚀 Reach CRM - Frontend SPA
 
-This project was generated using [Angular CLI](https://github.com/angular/angular-cli) version 21.2.3.
+Una Single Page Application (SPA) interactiva desarrollada con **Angular**, diseñada para consumir la API de Reach CRM. Presenta una interfaz de usuario moderna con un tablero de ventas interactivo (Kanban).
 
-## Development server
+<div align="center">
+  <img src="https://img.shields.io/badge/angular-%23DD0031.svg?style=for-the-badge&logo=angular&logoColor=white" alt="Angular" />
+  <img src="https://img.shields.io/badge/typescript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
+  <img src="https://img.shields.io/badge/tailwindcss-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="Tailwind CSS" />
+  <img src="https://img.shields.io/badge/rxjs-%23B7178C.svg?style=for-the-badge&logo=reactivex&logoColor=white" alt="RxJS" />
+</div>
 
-To start a local development server, run:
+![Tablero Kanban de Reach CRM](./Reach-CRM.png)
 
-```bash
-ng serve
-```
+## 🛠️ Stack Tecnológico
+* **Framework:** Angular (Arquitectura Standalone Components)
+* **Lenguaje:** TypeScript
+* **Estilos & UI:** Tailwind CSS v3
+* **Interactividad:** Angular CDK (Component Dev Kit)
+* **Peticiones HTTP:** RxJS (Observables)
 
-Once the server is running, open your browser and navigate to `http://localhost:4200/`. The application will automatically reload whenever you modify any of the source files.
+## ✨ Características Principales
+* **Autenticación Segura (JWT):** Implementación de `HttpInterceptorFn` para adjuntar automáticamente el token Bearer en las cabeceras de peticiones salientes.
+* **Tablero Kanban Dinámico:** Funcionalidad Drag & Drop construida con `@angular/cdk/drag-drop` para mover oportunidades de venta entre etapas (Prospecto -> Negociación -> Ganada) sincronizando el estado con el Backend en tiempo real.
+* **Formularios Reactivos (Reactive Forms):** Validaciones complejas en tiempo real (ej. validación de email, campos requeridos) directamente en el componente TypeScript.
+* **Gestión de Estado Local:** Reutilización inteligente de componentes visuales (Modales y Formularios) para alternar entre operaciones POST (Crear) y PUT (Editar) sin recargar la vista.
 
-## Code scaffolding
-
-Angular CLI includes powerful code scaffolding tools. To generate a new component, run:
-
-```bash
-ng generate component component-name
-```
-
-For a complete list of available schematics (such as `components`, `directives`, or `pipes`), run:
-
-```bash
-ng generate --help
-```
-
-## Building
-
-To build the project run:
-
-```bash
-ng build
-```
-
-This will compile your project and store the build artifacts in the `dist/` directory. By default, the production build optimizes your application for performance and speed.
-
-## Running unit tests
-
-To execute unit tests with the [Vitest](https://vitest.dev/) test runner, use the following command:
-
-```bash
-ng test
-```
-
-## Running end-to-end tests
-
-For end-to-end (e2e) testing, run:
-
-```bash
-ng e2e
-```
-
-Angular CLI does not come with an end-to-end testing framework by default. You can choose one that suits your needs.
-
-## Additional Resources
-
-For more information on using the Angular CLI, including detailed command references, visit the [Angular CLI Overview and Command Reference](https://angular.dev/tools/cli) page.
+## 🚀 Cómo ejecutar en local
+1. Clona este repositorio y navega a la carpeta.
+2. Instala las dependencias de Node: `npm install`
+3. Levanta el servidor de desarrollo: `ng serve`
+4. Abre tu navegador en `http://localhost:4200`
